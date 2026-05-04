@@ -1,0 +1,385 @@
+{
+  "heading": "G9_Operations on Real Numbers",
+  "topics": [
+    {
+      "heading": "Operations on Real Numbers",
+      "questions": [
+{
+  "questionNo": 1,
+  "question": [
+    "Calculate the sum of the following two rational numbers:<br><br>",
+    {"fraction": {"numerator": "4", "denominator": "5"}},
+    " + ",
+    {"fraction": {"numerator": "7", "denominator": "10"}}
+  ],
+  "options": [
+    {"fraction": {"numerator": "15", "denominator": "10"}},
+    {"fraction": {"numerator": "1", "denominator": "2"}},
+    {"fraction": {"numerator": "7", "denominator": "10"}},
+    {"fraction": {"numerator": "6", "denominator": "50"}}
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Solve the following addition of rational numbers:<br><br>",
+    {"fraction": {"numerator": "5", "denominator": "7"}},
+    " + ",
+    {"fraction": {"numerator": "3", "denominator": "5"}}
+  ],
+  "options": [
+    {"fraction": {"numerator": "8", "denominator": "10"}},
+    {"fraction": {"numerator": "15", "denominator": "24"}},
+    {"fraction": {"numerator": "46", "denominator": "35"}},
+    {"fraction": {"numerator": "9", "denominator": "12"}}
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 3,
+  "question": [
+    "Calculate the value:<br><br>",
+    {"fraction": {"numerator": "4", "denominator": "7"}},
+    " ÷ ",
+    {"fraction": {"numerator": "12", "denominator": "35"}}
+  ],
+  "options": [
+    {"fraction": {"numerator": "8", "denominator": "15"}},
+    {"fraction": {"numerator": "5", "denominator": "3"}},
+    {"fraction": {"numerator": "6", "denominator": "5"}},
+    {"fraction": {"numerator": "10", "denominator": "12"}}
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 4,
+  "question": [
+    "Simplify the expression:<br><br>",
+    "4", {"root": {"value": "5"}}, " − ", {"root": {"value": "5"}}
+  ],
+  "options": [
+    "5",
+    ["9", {"root": {"value": "5"}}],
+    ["3", {"root": {"value": "5"}}],
+    [{"root": {"value": "5"}}]
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 5,
+  "question": [
+    "Add the following:<br><br>",
+    "(7", {"root": {"value": "7"}}, " − 5", {"root": {"value": "5"}}, ") + (",
+    {"root": {"value": "7"}}, " + 2", {"root": {"value": "5"}}, ")"
+  ],
+  "options": [
+    ["4", {"root": {"value": "7"}}, " − 2", {"root": {"value": "5"}}],
+    ["8", {"root": {"value": "7"}}, " − 3", {"root": {"value": "5"}}],
+    ["2", {"root": {"value": "7"}}, " − 2", {"root": {"value": "5"}}],
+    ["8", {"root": {"value": "7"}}, " − 4", {"root": {"value": "5"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 6,
+  "question": [
+    "Simplify by combining similar terms:<br><br>",
+    "5", {"root": {"value": "3"}}, " − 4", {"root": {"value": "12"}}, " + 9", {"root": {"value": "75"}}
+  ],
+  "options": [
+    ["8", {"root": {"value": "3"}}],
+    ["6", {"root": {"value": "3"}}],
+    ["42", {"root": {"value": "3"}}],
+    ["4", {"root": {"value": "3"}}]
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 7,
+  "question": [
+    "What is the result of adding a non-zero rational number (like 5) by an irrational number (like ",
+    {"root": {"value": "2"}}, ")?"
+  ],
+  "options": [
+    "Always a rational number",
+    "Always an irrational number",
+    "Sometimes rational, sometimes irrational",
+    "An integer"
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Simplify the expression:<br><br>",
+    "7 × (5 + ", {"root": {"value": "3"}}, ")"
+  ],
+  "options": [
+    ["5 + 7", {"root": {"value": "3"}}],
+    ["35 + 7", {"root": {"value": "3"}}],
+    ["35 + ", {"root": {"value": "3"}}],
+    ["7", {"root": {"value": "3"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 9,
+  "question": [
+    "Simplify:<br><br>",
+    {"root": {"value": "3"}}, " × ", {"root": {"value": "11"}}
+  ],
+  "options": [
+    [{"root": {"value": "12"}}],
+    [{"root": {"value": "33"}}],
+    "35",
+    ["5", {"root": {"value": "7"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 10,
+  "question": [
+    "Multiply:<br><br>",
+    "9", {"root": {"value": "28"}}, " × 3", {"root": {"value": "7"}}
+  ],
+  "options": [
+    "420",
+    "378",
+    ["6", {"root": {"value": "196"}}],
+    ["14", {"root": {"value": "7"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 11,
+  "question": [
+    "Divide:<br><br>",
+    "15", {"root": {"value": "15"}}, " ÷ 5", {"root": {"value": "3"}}
+  ],
+  "options": [
+    ["3", {"root": {"value": "5"}}],
+    ["3", {"root": {"value": "12"}}],
+    ["4", {"root": {"value": "5"}}],
+    ["8", {"root": {"value": "5"}}]
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 12,
+  "question": [
+    "Which of the following operations results in a Rational Number?"
+  ],
+  "options": [
+    [{"root": {"value": "2"}}, " + ", {"root": {"value": "2"}}],
+    [{"root": {"value": "12"}}, " × ", {"root": {"value": "3"}}],
+    [{"root": {"value": "18"}}, " ÷ ", {"root": {"value": "3"}}],
+    [{"root": {"value": "5"}}, " − ", {"root": {"value": "3"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 13,
+  "question": [
+    "Expand using the distributive property:<br><br>",
+    "4(2 + ", {"root": {"value": "5"}}, ")<br><br>",
+    "(write your answer using radical sign)<br><br>",
+    "______", " ___dropdown___ ", "______", "___sqrt___"
+  ],
+  "dropdown": [["+", "−", "×", "÷"]],
+  "input": ["", "", "", ""],
+  "answer": ["8", "+", "4", "5"]
+},
+{
+  "questionNo": 14,
+  "question": [
+    "Simplify:<br><br>",
+    {"root": {"value": "5"}}, "(", {"root": {"value": "5"}}, " + 2)<br><br>",
+    "(write your answer using radical sign)<br><br>",
+    "______", " ___dropdown___ ", "______", "___sqrt___"
+  ],
+  "dropdown": [["+", "−", "×", "÷"]],
+  "input": ["", "", "", ""],
+  "answer": ["5", "+", "2", "5"]
+},
+{
+  "questionNo": 15,
+  "question": [
+    "Calculate the product:<br><br>",
+    {"root": {"value": "24"}}, " × ", {"root": {"value": "6"}},
+    "<br><br>= ______"
+  ],
+  "input": [""],
+  "answer": ["12"]
+},
+{
+  "questionNo": 16,
+  "question": [
+    "Simplify the expression into a single term:<br><br>",
+    "7", {"root": {"value": "147"}}, " − ",
+    {"fraction": {"numerator": "7", "denominator": "3"}},
+    {"root": {"value": "243"}},
+    "<br><br>= ______", "___sqrt___"
+  ],
+  "input": ["",""],
+  "answer": ["28","3"]
+},
+{
+  "questionNo": 17,
+  "question": [
+    "Expand and simplify:<br><br>",
+    "(", {"root": {"value": "5"}}, " + 5)(",
+    {"root": {"value": "3"}}, " − 1)"
+  ],
+  "options": [
+    [{"root": {"value": "5"}}, " − ", {"root": {"value": "15"}}, " + 5", {"root": {"value": "3"}}, " − 5"],
+    [{"root": {"value": "15"}}, " − ", {"root": {"value": "5"}}, " + 5", {"root": {"value": "3"}}, " − 5"],
+    [{"root": {"value": "15"}}, " − ", {"root": {"value": "5"}}, " − 5", {"root": {"value": "3"}}, " − 5"],
+    [{"root": {"value": "15"}}, " − ", {"root": {"value": "5"}}, " + 5", {"root": {"value": "3"}}, " + 5"]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 18,
+  "question": [
+    "Expand and Simplify:<br><br>",
+    "(3 + ", {"root": {"value": "3"}}, ")(3 − ", {"root": {"value": "3"}}, ")"
+  ],
+  "options": [
+    "6",
+    "10",
+    ["25 − ", {"root": {"value": "5"}}],
+    "30"
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 19,
+  "question": [
+    "Check if the following number is Rational or Irrational:<br><br>",
+    "(3 − ", {"root": {"value": "2"}}, ")(3 + ", {"root": {"value": "2"}}, ")"
+  ],
+  "options": [
+    "Rational",
+    "Irrational"
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 20,
+  "question": [
+    "Expand:<br><br>",
+    "(", {"root": {"value": "5"}}, " + ", {"root": {"value": "11"}}, ")²"
+  ],
+  "options": [
+    "10",
+    ["16 + 2", {"root": {"value": "55"}}],
+    ["21 + ", {"root": {"value": "10"}}],
+    ["3 + 7", {"root": {"value": "3"}}]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 21,
+  "question": [
+    "Rationalise the denominator of the following expression:<br><br>",
+    {"fraction": {"numerator": "1", "denominator": ["5 + ", {"root": {"value": "2"}}]}}
+  ],
+  "options": [
+    {"fraction": {"numerator": ["5 − ", {"root": {"value": "2"}}], "denominator": "23"}},
+    {"fraction": {"numerator": ["5 + ", {"root": {"value": "2"}}], "denominator": "23"}},
+    {"fraction": {"numerator": ["3 − ", {"root": {"value": "2"}}], "denominator": "11"}},
+    {"fraction": {"numerator": ["3 − ", {"root": {"value": "2"}}], "denominator": "5"}}
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 22,
+  "question": [
+    "Rationalise the denominator and simplify the expression:<br><br>",
+    {"fraction": {"numerator": "2", "denominator": [{"root": {"value": "7"}}, " − ", {"root": {"value": "3"}}]}}
+  ],
+  "options": [
+    ["2(", {"root": {"value": "5"}}, " − ", {"root": {"value": "3"}}, ")"],
+    {"fraction": {"numerator": ["4(", {"root": {"value": "5"}}, " + ", {"root": {"value": "3"}}, ")"], "denominator": "8"}},
+    {"fraction": {"numerator": [{"root": {"value": "7"}}, " + ", {"root": {"value": "3"}}], "denominator": "2"}},
+    ["2", {"root": {"value": "5"}}, " − 2", {"root": {"value": "3"}}]
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 23,
+  "question": [
+    "A rectangular garden has a length of 3", {"root": {"value": "2"}},
+    " metres and a width of ", {"root": {"value": "32"}},
+    " metres. Calculate the area of the garden.<br><br>",
+    "(Hint: Area = Length × Width)"
+  ],
+  "options": [
+    ["10", {"root": {"value": "2"}}, " m²"],
+    "24 m²",
+    ["5", {"root": {"value": "16"}}, " m²"],
+    ["14", {"root": {"value": "2"}}, " m²"]
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 24,
+  "question": [
+    "The area of a rectangle is 48 m². If the length is 8", {"root": {"value": "3"}},
+    " m, find the width.<br><br>",
+    "(Hint: Area = Length × Width)"
+  ],
+  "options": [
+    ["2", {"root": {"value": "3"}}, " m"],
+    ["6", {"root": {"value": "3"}}, " m"],
+    "2 m",
+    ["3", {"root": {"value": "2"}}, " m"]
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 25,
+  "question": [
+    "A square has a side length of (5 + ", {"root": {"value": "3"}}, ") cm.<br>",
+    "Find the exact area of the square.<br>",
+    "(Hint: Area = Side²)<br>",
+    "(write your answer using radical sign)<br><br>",
+    "______ ___dropdown___ ______ ___sqrt___ cm²"
+  ],
+  "input": ["", "", "", ""],
+  "dropdown": [["+", "−", "×", "÷"]],
+  "answer": ["28", "+", "10", "3"]
+},
+{
+  "questionNo": 26,
+  "question": [
+    "A square field has a side length of (4", {"root": {"value": "2"}},
+    " + 2) metres. Calculate the total length of fencing needed (Perimeter).<br><br>",
+    "(Hint: Perimeter of square = 4 × Side)"
+  ],
+  "options": [
+    ["(16", {"root": {"value": "2"}}, " + 8) m"],
+    ["(4", {"root": {"value": "2"}}, " + 6) m"],
+    ["(8 + 12", {"root": {"value": "2"}}, ") m"],
+    ["(6", {"root": {"value": "2"}}, " + 9) m"]
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 27,
+  "question": [
+    "Find the perimeter of a triangle with side lengths 7 cm, 4", {"root": {"value": "2"}},
+    " cm, and ", {"root": {"value": "50"}}, " cm.<br><br>",
+    "(Hint: Perimeter = Sum of all sides)<br><br>",
+   "______ ___dropdown___ ______ ___sqrt___ cm²"
+  ],
+  "input": ["", "", "", ""],
+  "dropdown": [["+", "−", "×", "÷"]],
+  "answer": ["7", "+", "9", "2"]
+}
+]
+
+    }
+  ]
+}
